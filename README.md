@@ -1,15 +1,15 @@
 
-# 🚗 Car Price Prediction | Regression Modeling
+# 🚗 Car Price Prediction
 
 A machine learning project focused on predicting used car selling prices using regression algorithms, exploratory data analysis, and feature engineering.
 
-## 📌 Overview
+## Overview
 
 Car prices depend on several factors, including the vehicle's age, current market price, mileage, fuel type, transmission, and ownership history.
 
 This project analyzes these factors and develops regression models to estimate car selling prices. It explores data preprocessing, categorical encoding, model evaluation, feature scaling, and polynomial feature engineering to investigate how different approaches affect prediction performance.
 
-## 🎯 Objectives
+## Objectives
 
 - Explore the relationships between car characteristics and selling prices.
 - Clean and preprocess the dataset.
@@ -19,7 +19,7 @@ This project analyzes these factors and develops regression models to estimate c
 - Investigate normalization and polynomial feature engineering.
 - Generate selling-price predictions for hypothetical car samples.
 
-## 📊 Dataset
+## Dataset
 
 The notebook works with a dataset containing **301 car records** and the following features:
 
@@ -37,7 +37,7 @@ The notebook works with a dataset containing **301 car records** and the followi
 
 The `Car_Name` column is removed during preprocessing, and the car's age is derived from its manufacturing year.
 
-## 🔍 Exploratory Data Analysis
+## Exploratory Data Analysis
 
 The project uses visualizations to investigate the dataset and identify relationships between features and the target variable.
 
@@ -50,7 +50,7 @@ Key analyses include:
 - Distributions of fuel type, seller type, transmission, and ownership.
 - Correlation analysis between numerical features.
 
-## 🧹 Data Preprocessing
+## Data Preprocessing
 
 The preprocessing workflow includes:
 
@@ -65,7 +65,7 @@ The preprocessing workflow includes:
 
 The initial train-test split uses 75% of the data for training and 25% for testing.
 
-## 🤖 Regression Models
+## Regression Models
 
 The notebook explores the following regression approaches.
 
@@ -85,7 +85,7 @@ Establishes a linear baseline for predicting car selling prices from the availab
 
 Expands the feature set with interaction terms and polynomial features to model more complex relationships between car characteristics and selling prices.
 
-## ⚙️ Feature Scaling
+## Feature Scaling
 
 The project investigates two scaling techniques:
 
@@ -94,7 +94,7 @@ The project investigates two scaling techniques:
 
 The notebook compares the resulting regression metrics to examine how scaling affects model evaluation.
 
-## 📈 Model Evaluation
+## Model Evaluation
 
 Model performance is evaluated using:
 
@@ -107,7 +107,7 @@ Model performance is evaluated using:
 
 The notebook also applies **7-fold cross-validation** to examine model performance across multiple data splits.
 
-## 🏆 Results
+## Results
 
 In the displayed experiment, the polynomial feature-engineering model reports:
 
@@ -122,13 +122,13 @@ The displayed 7-fold cross-validation results for this experiment have a mean R�
 
 These are the results recorded in the notebook, not independently reproduced results. The evaluation pipeline should be reviewed before treating them as a reliable estimate of generalization performance.
 
-## 🔮 Price Prediction
+## Price Prediction
 
 The final section demonstrates how a trained regression model can generate a predicted selling price for a hypothetical car sample using its input features.
 
 The notebook includes an example prediction of approximately **4.17 thousand dollars**. This is an illustrative prediction for the constructed sample, not a general performance guarantee.
 
-## 🛠️ Technologies & Libraries
+## Technologies & Libraries
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
@@ -138,7 +138,7 @@ The notebook includes an example prediction of approximately **4.17 thousand dol
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 
-## 🚀 Getting Started
+## Getting Started
 
 Clone the repository:
 
@@ -156,7 +156,7 @@ Open `Regression Project.ipynb` in Jupyter Notebook or JupyterLab and run the ce
 
 **Note:** The notebook currently reads the dataset from a local Windows file path. Update the `pd.read_csv()` path to point to your local copy of the dataset before running the notebook.
 
-## 📚 Key Learning Outcomes
+## Learning Outcomes
 
 - Exploratory data analysis and visualization.
 - Data cleaning and categorical feature encoding.
@@ -165,3 +165,7 @@ Open `Regression Project.ipynb` in Jupyter Notebook or JupyterLab and run the ce
 - Feature scaling and polynomial feature engineering.
 - Cross-validation for model assessment.
 - Generating predictions from trained regression models.
+
+## License
+
+This project is licensed under the GNU Affero General Public License v3.0 (AGPL-3.0). See the [LICENSE](LICENSE) file for details.
